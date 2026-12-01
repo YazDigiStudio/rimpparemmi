@@ -10,9 +10,9 @@ press_zip_url: ""
 short_text_fi: Olet perillä, sinä rakastat on noin 40 minuutin mittainen
   musiikillinen esitys, joka kuljettaa katsojan rakkauden eri sävyihin, toiseen
   ihmiseen, kaipuuseen ja itse elämään.
-short_text_en: You figured it out, you love, You Love is a musical performance
-  lasting about 40 minutes that takes the audience on a journey through the
-  different facets of love—love for another person, longing, and life itself.
+short_text_en: You figured it out, you love is a 40 minute musical
+  performance  that takes the audience on a journey through different facets of
+  love – love for another person, longing, and life itself.
 long_text_fi: >-
   ## **Olet perillä, sinä rakastat**
 
@@ -34,7 +34,7 @@ long_text_en: >-
   ### **– a heartwarming encounter of music, poetry, and dance**
 
 
-  *You figured it out, you love,* is a musical performance lasting about 40 minutes that takes the audience on a journey through the different shades of love—for another person, for longing, and for life itself.
+  *You figured it out, you love,* is a musical performance lasting about 40 minutes that takes the audience on a journey through the different shades of love – for another person, for longing, and for life itself.
 
 
   Three performers take the stage: a musician and two stage performers. The performance is built around beloved Finnish songs, punctuated by poetic texts and subtle moments of dance. Dancer Laura Kallas’s movement brings sensitivity and a physical presence to the work.
@@ -42,19 +42,19 @@ long_text_en: >-
 
   The musical world of the piece is familiar and accessible to the audience—featuring beloved songs by Badding, Hector, Juha Tapio, and Eppu Normaali, among others. The production particularly appeals to a senior audience but touches people of all ages.
 info_fi: |-
-  esiintyjät: Laura Kallas, Joni Kuokkanen, Jukka Nurmela
+  Esiintyjät: Laura Kallas, Joni Kuokkanen, Jukka Nurmela
 
-  ohjaus: Joni Kuokkanen
+  Ohjaus: Joni Kuokkanen
 
-  musiikin sovitukset: Lauri Uusitalo ja työryhmä
+  Musiikin sovitukset: Lauri Uusitalo ja työryhmä
 info_en: |-
   Cast: Laura Kallas, Joni Kuokkanen, Jukka Nurmela
 
   Directed by: Joni Kuokkanen
 
   Music arrangements: Lauri Uusitalo and the production team
-additional_info_fi: "Ensi-ilta: syyskuu 2026"
-additional_info_en: "Premiere: September 2026"
+additional_info_fi: "Ensi-ilta: 23.9.2026 Taivalkoski"
+additional_info_en: "Premiere: 23.9.2026 in Taivalkoski"
 sort_order: 11
 badge_fi: Kiertueella
 badge_en: On tour
@@ -62,5 +62,5 @@ is_touring: true
 vierailuesitys: false
 duration_fi: 40 min.
 duration_en: 40 min.
-age_recommendation_fi: seniori-ikäiset
-age_recommendation_en: seniors
+age_recommendation_fi: Ikäihmiset
+age_recommendation_en: Older people
