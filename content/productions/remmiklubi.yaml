@@ -1,6 +1,6 @@
 id: remmiklubi
 title_fi: Remmiklubikevät 2027
-title_en: Remmiklubi Spring 2027
+title_en: Remmi Club Spring 2027
 subtitle_fi: Kuusi iltaa musiikkia, tanssia ja elokuvia
 subtitle_en: Six evenings of music, dance and film
 status: active
@@ -9,7 +9,7 @@ primary_image: https://firebasestorage.googleapis.com/v0/b/rimpparemmi-b3154.fir
 short_text_fi: Keväällä 2027 Remmiklubi tuo Rovaniemelle kuusi erilaista iltaa,
   joissa kuullaan jazzia ja ennakkoluulotonta livemusiikkia, nähdään tanssia ja
   sukelletaan tanssielokuvien maailmaan.
-short_text_en: In spring 2027, Remmiklubi brings six unique evenings to
+short_text_en: In spring 2027, Remmi Club brings six unique evenings to
   Rovaniemi, featuring jazz, adventurous live music, dance performances and the
   fascinating world of dance films.
 long_text_fi: >-
@@ -28,32 +28,32 @@ long_text_fi: >-
   ### **Kevään 2027 ohjelmisto**
 
 
-  **22.1. Trio Taival**
+  **22.1. [Trio Taival](https://rimpparemmi.fi/ohjelmisto/triotaival)**
 
   Trio Taival vie kuulijansa pohjoismaisen jazzin ja fuusiomusiikin maisemiin. Luvassa on elävää vuoropuhelua, rytmistä rikkautta ja musiikillisia yllätyksiä.
 
 
-  **12.2. Moving North - Tanssileffaklubi**
+  **12.2. [Moving North - Tanssileffaklubi](https://rimpparemmi.fi/ohjelmisto/movingnorth)**
 
   Suosittu Moving North -tanssielokuvakiertue palaa Rovaniemelle! Illan aikana nähdään palkittuja tanssielokuvia, joissa liike nousee elokuvallisen kerronnan keskiöön. Näytöksen jälkeen yleisö pääsee keskustelemaan elokuvista panelistien kanssa.
 
 
-  **20.2. Common Spine & Kuusijärvi/Rönkkö**
+  **20.2. [Common Spine & Kuusijärvi/Rönkkö](https://rimpparemmi.fi/ohjelmisto/commonspine)**
 
   Kaksi omaleimaista kokoonpanoa, yksi ilta täynnä yllätyksiä. Common Spine Collective yhdistää tanssia, musiikkia ja muinaisia tarinoita, kun taas Kuusijärvi/Rönkkö luo elektronisella harmonikalla ja rummuilla kokeellisia äänimaisemia.
 
 
-  **3.4. Tanssiteatteri MD**
+  **3.4. [Tanssiteatteri MD](https://rimpparemmi.fi/ohjelmisto/mdjuhla)**
 
   Tanssiteatteri MD:n *Juhla* on elämäniloa, tanssia ja elävää musiikkia sykkivä esitys. Koreografi Ari Nummisen teoksessa juhlistetaan elämän monimuotoisuutta ja yhdessäolon voimaa.
 
 
-  **16.4. Tuomo Uusitalo Trio**
+  **16.4. [Tuomo Uusitalo Trio](https://rimpparemmi.fi/ohjelmisto/tuomouusitalo)**
 
   Pianisti Tuomo Uusitalon johtama trio tuo Remmiklubille modernia jazzia, jossa melodisuus, improvisaatio ja muusikoiden saumaton yhteispeli kohtaavat. Luvassa on tunnelmallinen ja energinen konsertti.
 
 
-  **14.5. Adele Sauros Basel Smash**
+  **14.5. [Adele Sauros Basel Smash](https://rimpparemmi.fi/ohjelmisto/adelexauros)**
 
   Saksofonisti Adele Sauroksen kansainvälinen jazzkvartetti Basel Smash tuo Rovaniemelle tuoretta, rohkeaa ja rytmisesti rikasta jazzia. Konsertti on osa yhtyeen uuden *Changing Colours* -albumin julkaisukiertuetta.
 
@@ -61,7 +61,7 @@ long_text_fi: >-
   ### **Klubilipulla koko kevät 120 €**
 
 
-  Remmiklubin henkilökohtainen klubikortti sisältää yhden sisäänpääsyn jokaiseen kuuteen klubi-iltaan.
+  Remmiklubin henkilökohtainen klubilippu sisältää yhden sisäänpääsyn jokaiseen kuuteen klubi-iltaan. Liput voit ostaa [täältä](https://www.netticket.fi/tanssiteatteri-rimpparemmi)!
 
 
   **Klubilippu 120 €
@@ -70,9 +70,6 @@ long_text_fi: >-
 
 
   Klubilipulla säästät 36 € verrattuna erikseen ostettuihin lippuihin.
-
-
-  Yksittäisliput tulevat myyntiin 7.12.2026.
 
 
   **Paikka:** Kulttuuritalo Wiljami, Rovaniemi
@@ -125,7 +122,7 @@ long_text_en: >-
   ### Enjoy the Entire Season with a Club Pass for €120
 
 
-  The personal Remmiklubi Club Pass includes admission to all six club evenings.
+  The personal Remmi Club Pass includes admission to all six club evenings. Club Pass and tickets can be purchased [here](https://www.netticket.fi/tanssiteatteri-rimpparemmi?language=en)!
 
 
   **Club Pass: 120€**
@@ -136,13 +133,10 @@ long_text_en: >-
   Save €36 with a Club Pass compared to purchasing individual tickets.
 
 
-  Single tickets go on sale on 7 December 2026.
-
-
   **Venue:** Culture house Wiljami, Rovaniemi, Finland
 sort_order: 1
 badge_fi: Remmiklubi
-badge_en: Remmiklubi
+badge_en: Remmi Club
 is_touring: false
 vierailuesitys: true
 remmiklubi: true
